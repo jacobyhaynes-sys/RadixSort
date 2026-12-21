@@ -56,4 +56,19 @@ public class RadixSort {
         return output;
     }
 
+    public static void copyOutput(Integer[] numbers, Integer[] output) {
+        for (int i = 0; i < numbers.length; i++) {
+            numbers[i] = output[i];
+
+        }
+    }
+
+    public static void countingSort(Integer[] numbers, long exponent) {
+
+        int[] count = countDigits(numbers, exponent);
+        cumulativeCount(count);
+        Integer[] output = buildOutput(numbers, count, exponent);
+        copyOutput(numbers, output);
+    }
+
 }
