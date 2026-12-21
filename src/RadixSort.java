@@ -41,19 +41,17 @@ public class RadixSort {
 
         Integer[] output = new Integer[numbers.length];
 
-        
-
         for (int i = numbers.length - 1; i >= 0; i--) {
             int digit = getDigit(numbers[i], exponent);
             int position = count[digit] - 1;
-            output[position] = numbers[i];
             count[digit]--;
-            //System.out.println(
-            //"Number: " + numbers[i] +
-            //" | Digit: " + digit +
-            //" | Position: " + position
+            output[position] = numbers[i];
 
-            
+            // System.out.println(
+            // "Number: " + numbers[i] +
+            // " | Digit: " + digit +
+            // " | Position: " + position
+
         }
         return output;
     }
