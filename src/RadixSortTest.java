@@ -46,9 +46,7 @@ public class RadixSortTest {
         System.out.println("After copying:");
         System.out.println(Arrays.toString(numbers0));
 
-        Integer[] sortTest = {
-                783, 99, 472, 182, 264, 543,
-                356, 295, 692, 491, 94 };
+        Integer[] sortTest = {783, 99, 472, 182, 264, 543, 356, 295, 692, 491, 94 };
 
         System.out.println("Original array:");
         System.out.println(Arrays.toString(sortTest));
@@ -64,5 +62,15 @@ public class RadixSortTest {
         RadixSort.countingSort(sortTest, 100);
         System.out.println("Hundreds digit:");
         System.out.println(Arrays.toString(sortTest));
+
+        Integer[] finalTest = {783, 99, 472, 182, 264, 543, 356, 295, 692, 491, 94};
+
+        System.out.println("Before Radix Sort:");
+        System.out.println(Arrays.toString(finalTest));
+
+        RadixSort.radixSort(finalTest);
+
+        System.out.println("After Radix Sort:");
+        System.out.println(Arrays.toString(finalTest));
     }
 }

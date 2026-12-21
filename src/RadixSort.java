@@ -71,4 +71,13 @@ public class RadixSort {
         copyOutput(numbers, output);
     }
 
+    public static void radixSort(Integer[] numbers) {
+
+        int max = findMax(numbers);
+        for (long exponent = 1; max / exponent > 0; exponent *= 10) {
+            countingSort(numbers, exponent);
+        }
+
+    }
+
 }
