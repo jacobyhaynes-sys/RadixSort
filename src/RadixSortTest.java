@@ -29,5 +29,6 @@ public class RadixSortTest {
         displayTest(numbers6, 6);
 
         System.out.println(RadixSort.getDigit(783, 1));
+        System.out.println(Arrays.toString(RadixSort.countDigits(numbers0, 100)));
     }
 }

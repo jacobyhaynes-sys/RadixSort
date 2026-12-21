@@ -18,5 +18,14 @@ public class RadixSort {
         return (int) digit;
         
     }
+    public static int[] countDigits(Integer[] numbers, long exponent) {
+        int [] count = new int[10];
+        
+        for (int i = 0; i < numbers.length; i++) {
+            int digit = getDigit(numbers[i], exponent);
+            count[digit]++;
+        }  
+        return count;  
+    }
     
 }
