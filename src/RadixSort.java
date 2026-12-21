@@ -11,21 +11,30 @@ public class RadixSort {
         }
         return max;
     }
+
     public static int getDigit(int number, long exponent) {
         long result = number / exponent;
         long digit = result % 10;
-        
+
         return (int) digit;
-        
+
     }
+
     public static int[] countDigits(Integer[] numbers, long exponent) {
-        int [] count = new int[10];
-        
+        int[] count = new int[10];
+
         for (int i = 0; i < numbers.length; i++) {
             int digit = getDigit(numbers[i], exponent);
             count[digit]++;
-        }  
-        return count;  
+        }
+        return count;
     }
-    
+
+    public static int[] cumulativeCount(int[] count) {
+        for (int i = 1; i < count.length; i++) {
+            count[i] = count[i] + count[i - 1];
+        }
+        return count;
+    }
+
 }
