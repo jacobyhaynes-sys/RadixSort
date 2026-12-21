@@ -35,5 +35,12 @@ public class RadixSortTest {
 
         System.out.println(Arrays.toString(frequencies));
         System.out.println(Arrays.toString(RadixSort.cumulativeCount(frequencies)));
+
+        frequencies = RadixSort.countDigits(numbers0, 1);
+        int[] cumulative = RadixSort.cumulativeCount(frequencies);
+
+        Integer[] output = RadixSort.buildOutput(numbers0, cumulative, 1);
+
+        System.out.println(Arrays.toString(output));
     }
 }
