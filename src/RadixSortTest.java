@@ -27,5 +27,7 @@ public class RadixSortTest {
         displayTest(numbers4, 4);
         displayTest(numbers5, 5);
         displayTest(numbers6, 6);
+
+        System.out.println(RadixSort.getDigit(783, 1));
     }
 }

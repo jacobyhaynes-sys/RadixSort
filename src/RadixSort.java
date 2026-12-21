@@ -11,4 +11,12 @@ public class RadixSort {
         }
         return max;
     }
+    public static int getDigit(int number, long exponent) {
+        long result = number / exponent;
+        long digit = result % 10;
+        
+        return (int) digit;
+        
+    }
+    
 }
